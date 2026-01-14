@@ -1,0 +1,7 @@
+{
+  "name": "形象AI助手 (Image AI Assistant)",
+  "description": "A professional AI image consultant that analyzes your face shape, style, and body proportions to provide personalized beauty, fashion, and fitness advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
